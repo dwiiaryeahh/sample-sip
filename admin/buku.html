@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Buku - Admin Perpustakaan</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📚 Admin Panel</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="menu-item">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="buku.html" class="menu-item active">
+                    <span class="icon">📖</span>
+                    <span>Data Buku</span>
+                </a>
+                <a href="peminjaman.html" class="menu-item">
+                    <span class="icon">🔄</span>
+                    <span>Data Peminjaman</span>
+                </a>
+                <a href="peserta.html" class="menu-item">
+                    <span class="icon">👥</span>
+                    <span>Data Peserta</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../login.html" class="logout-btn">
+                    <span class="icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Data Buku</h1>
+                <p>Kelola data buku perpustakaan</p>
+            </header>
+
+            <!-- Form Add Buku -->
+            <div class="content-section">
+                <h2>Tambah Buku Baru</h2>
+                <form class="form-horizontal">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="kode-buku">Kode Buku</label>
+                            <input type="text" id="kode-buku" placeholder="Masukkan kode buku" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="judul-buku">Judul Buku</label>
+                            <input type="text" id="judul-buku" placeholder="Masukkan judul buku" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pengarang">Pengarang</label>
+                            <input type="text" id="pengarang" placeholder="Masukkan nama pengarang" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="penerbit">Penerbit</label>
+                            <input type="text" id="penerbit" placeholder="Masukkan nama penerbit" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tahun">Tahun Terbit</label>
+                            <input type="number" id="tahun" placeholder="2024" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="stok">Stok</label>
+                            <input type="number" id="stok" placeholder="0" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Tambah Buku</button>
+                </form>
+            </div>
+
+            <!-- List Buku -->
+            <div class="content-section">
+                <h2>Daftar Buku</h2>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Kode Buku</th>
+                            <th>Judul Buku</th>
+                            <th>Pengarang</th>
+                            <th>Penerbit</th>
+                            <th>Tahun</th>
+                            <th>Stok</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>BK001</td>
+                            <td>Pemrograman Web HTML & CSS</td>
+                            <td>Andi Prasetyo</td>
+                            <td>Informatika</td>
+                            <td>2023</td>
+                            <td>15</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>BK002</td>
+                            <td>Database MySQL</td>
+                            <td>Budi Santoso</td>
+                            <td>Andi Publisher</td>
+                            <td>2022</td>
+                            <td>10</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>BK003</td>
+                            <td>Algoritma & Pemrograman</td>
+                            <td>Siti Rahmawati</td>
+                            <td>Elex Media</td>
+                            <td>2024</td>
+                            <td>20</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>BK004</td>
+                            <td>Jaringan Komputer</td>
+                            <td>Ahmad Fauzi</td>
+                            <td>Informatika</td>
+                            <td>2023</td>
+                            <td>8</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>BK005</td>
+                            <td>Sistem Operasi Linux</td>
+                            <td>Dewi Lestari</td>
+                            <td>Andi Publisher</td>
+                            <td>2022</td>
+                            <td>12</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

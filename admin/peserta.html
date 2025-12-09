@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Peserta - Admin Perpustakaan</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📚 Admin Panel</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="dashboard.html" class="menu-item">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="buku.html" class="menu-item">
+                    <span class="icon">📖</span>
+                    <span>Data Buku</span>
+                </a>
+                <a href="peminjaman.html" class="menu-item">
+                    <span class="icon">🔄</span>
+                    <span>Data Peminjaman</span>
+                </a>
+                <a href="peserta.html" class="menu-item active">
+                    <span class="icon">👥</span>
+                    <span>Data Peserta</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../login.html" class="logout-btn">
+                    <span class="icon">🚪</span>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Data Peserta</h1>
+                <p>Kelola data anggota perpustakaan</p>
+            </header>
+
+            <!-- Form Add Peserta -->
+            <div class="content-section">
+                <h2>Tambah Peserta Baru</h2>
+                <form class="form-horizontal">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="id-peserta">ID Peserta</label>
+                            <input type="text" id="id-peserta" placeholder="Masukkan ID peserta" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="nama-peserta-add">Nama Lengkap</label>
+                            <input type="text" id="nama-peserta-add" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="Masukkan email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="telepon">Telepon</label>
+                            <input type="tel" id="telepon" placeholder="Masukkan nomor telepon" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="alamat">Alamat</label>
+                            <textarea id="alamat" rows="3" placeholder="Masukkan alamat lengkap" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="jenis-kelamin">Jenis Kelamin</label>
+                            <select id="jenis-kelamin" required>
+                                <option value="">Pilih jenis kelamin</option>
+                                <option value="Laki-laki">Laki-laki</option>
+                                <option value="Perempuan">Perempuan</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Tambah Peserta</button>
+                </form>
+            </div>
+
+            <!-- List Peserta -->
+            <div class="content-section">
+                <h2>Daftar Peserta</h2>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>ID Peserta</th>
+                            <th>Nama Lengkap</th>
+                            <th>Email</th>
+                            <th>Telepon</th>
+                            <th>Jenis Kelamin</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>PST001</td>
+                            <td>Budi Santoso</td>
+                            <td>budi.santoso@email.com</td>
+                            <td>081234567890</td>
+                            <td>Laki-laki</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>PST002</td>
+                            <td>Ani Wijaya</td>
+                            <td>ani.wijaya@email.com</td>
+                            <td>081234567891</td>
+                            <td>Perempuan</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>PST003</td>
+                            <td>Citra Dewi</td>
+                            <td>citra.dewi@email.com</td>
+                            <td>081234567892</td>
+                            <td>Perempuan</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>PST004</td>
+                            <td>Dimas Pratama</td>
+                            <td>dimas.pratama@email.com</td>
+                            <td>081234567893</td>
+                            <td>Laki-laki</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>PST005</td>
+                            <td>Eka Putri</td>
+                            <td>eka.putri@email.com</td>
+                            <td>081234567894</td>
+                            <td>Perempuan</td>
+                            <td>
+                                <button class="btn-edit">Edit</button>
+                                <button class="btn-delete">Hapus</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
