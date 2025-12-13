@@ -168,7 +168,7 @@ body {
 .content-section {
     background-color: white;
     padding: 1.5rem;
-    /* border-radius: 8px; */
+    border-radius: 8px;
     box-shadow: 0 6px 6px rgba(0, 0, 0, 0.1);
     margin-bottom: 2rem;
 }
@@ -178,7 +178,7 @@ body {
     font-size: 1.3rem;
     margin-bottom: 1.2rem;
     padding-bottom: 0.8rem;
-    border-bottom: 0.5px solid #1a1d49;
+    border-bottom: 1px solid #ecf0f1;
 }
 
 /* Form Styles */
@@ -255,7 +255,7 @@ body {
 }
 
 .data-table tbody tr {
-    border-bottom: 0.5px solid #1a1d49;
+    border-bottom: 1px solid #ecf0f1;
 }
 
 .data-table tbody tr:hover {
